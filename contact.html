@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="color-scheme" content="light dark">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact &amp; Notre Équipe — Bénin Découverte</title>
+  <meta name="description" content="Contactez notre équipe et rencontrez les passionnés qui conçoivent votre voyage sur mesure au Bénin.">
+  <link rel="icon" href="images/drapeau-benin.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container nav" aria-label="Navigation principale">
+      <a class="logo" href="index.html"><img class="logo-mark" src="images/drapeau-benin.svg" width="28" height="28" alt=""><span>Bénin<small>Découverte</small></span></a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Ouvrir le menu">
+      <label for="nav-toggle" class="burger">☰</label>
+      <ul class="menu">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a class="active" href="contact.html">Contact</a></li>
+      </ul>
+      <label class="theme" title="Mode jour / nuit">
+        <input type="checkbox" id="theme" aria-label="Changer de mode jour / nuit">
+        <span aria-hidden="true">☀️</span><span aria-hidden="true">🌙</span>
+      </label>
+    </nav>
+  </header>
+  <script src="theme.js"></script>
+
+  <main>
+    <section class="hero hero-center">
+      <div class="pic pic-hero-contact" aria-hidden="true"></div>
+      <div class="container hero-body">
+        <h1>Contactez-nous &amp; Rencontrez l'Équipe</h1>
+        <p>Une équipe de passionnés pour concevoir votre voyage sur mesure au Bénin.</p>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="contact-box">
+        <div>
+          <h2>Envoyez-nous un message</h2>
+          <form class="form" action="#" method="post">
+            <label for="nom">Nom</label>
+            <input id="nom" name="nom" type="text" autocomplete="name" required>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+            <label for="tel">Téléphone</label>
+            <input id="tel" name="tel" type="tel" autocomplete="tel">
+            <label for="sujet">Sujet</label>
+            <input id="sujet" name="sujet" type="text">
+            <label for="msg">Message</label>
+            <textarea id="msg" name="msg" required></textarea>
+            <button class="btn" type="submit">Envoyer</button>
+          </form>
+        </div>
+        <div class="infos">
+          <div class="info-row"><span>📍</span><div><b>Adresse</b>Cotonou, Haie Vive, Bénin</div></div>
+          <div class="info-row"><span>📞</span><div><b>Téléphone</b>+229 01 00 00 00 00</div></div>
+          <div class="info-row"><span>✉️</span><div><b>Email</b>contact@benin-decouverte.example</div></div>
+          <div class="map" role="img" aria-label="Carte stylisée de Cotonou"><span>Cotonou</span></div>
+        </div>
+      </div>
+    </div>
+
+    <section class="section pattern" id="equipe">
+      <div class="container">
+        <h2 class="section-title">Notre Équipe</h2>
+        <div class="team">
+          <article class="member"><div class="avatar av1" aria-hidden="true">K</div><div class="member-body"><h3>Koffi Mensah</h3><p>Directeur &amp; Guide expert</p></div></article>
+          <article class="member"><div class="avatar av2" aria-hidden="true">A</div><div class="member-body"><h3>Aminata Bio</h3><p>Responsable Culture &amp; Réservations</p></div></article>
+          <article class="member"><div class="avatar av3" aria-hidden="true">S</div><div class="member-body"><h3>Séraphine Houngbo</h3><p>Spécialiste Culture &amp; Patrimoine</p></div></article>
+          <article class="member"><div class="avatar av4" aria-hidden="true">G</div><div class="member-body"><h3>Gaston Dossou</h3><p>Logistique &amp; Circuits</p></div></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container foot">
+      <a class="logo" href="index.html"><img class="logo-mark" src="images/drapeau-benin.svg" width="28" height="28" alt=""><span>Bénin<small>Découverte</small></span></a>
+      <div><h4>Connectez-vous :</h4><p>Facebook · Instagram · YouTube</p></div>
+      <div><h4>Horaires d'ouverture</h4><p>Lun - Sam : 8h00 - 18h00</p></div>
+    </div>
+    <p class="copy">© 2026 Bénin Découverte — Photos : <a href="credits.html">crédits et licences</a>.</p>
+  </footer>
+</body>
+</html>

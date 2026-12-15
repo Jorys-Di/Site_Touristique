@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="color-scheme" content="light dark">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bénin Découverte — Voyagez au berceau du Vodoun</title>
+  <meta name="description" content="Explorez le Bénin : histoire, parcs nationaux, traditions et plages. Circuits sur mesure.">
+  <link rel="icon" href="images/drapeau-benin.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container nav" aria-label="Navigation principale">
+      <a class="logo" href="index.html"><img class="logo-mark" src="images/drapeau-benin.svg" width="28" height="28" alt=""><span>Bénin<small>Découverte</small></span></a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Ouvrir le menu">
+      <label for="nav-toggle" class="burger">☰</label>
+      <ul class="menu">
+        <li><a class="active" href="index.html">Accueil</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <label class="theme" title="Mode jour / nuit">
+        <input type="checkbox" id="theme" aria-label="Changer de mode jour / nuit">
+        <span aria-hidden="true">☀️</span><span aria-hidden="true">🌙</span>
+      </label>
+    </nav>
+  </header>
+  <script src="theme.js"></script>
+
+  <main>
+    <section class="hero hero-home">
+      <div class="pic pic-hero" aria-hidden="true"></div>
+      <div class="container hero-body">
+        <h1>Explorez le Bénin : Berceau du Vodoun et de la Nature Sauvage</h1>
+        <p>Découvrez une terre d'histoire, de parcs nationaux, de traditions et d'hospitalité chaleureuse.</p>
+      </div>
+    </section>
+
+    <form class="search" action="destinations.html" role="search">
+      <label>📍 <input type="text" placeholder="Où voulez-vous aller ?" aria-label="Destination"></label>
+      <label>📅 <input type="text" placeholder="Dates" aria-label="Dates"></label>
+      <label>👥 <input type="text" placeholder="Voyageurs" aria-label="Voyageurs"></label>
+      <button class="sr-only" type="submit">Rechercher</button>
+    </form>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Destinations Populaires</h2>
+        <div class="cards cards-4">
+          <a class="card" href="destinations.html#ganvie"><div class="pic pic-ganvie-2"></div><div class="card-body"><h3>Ganvié</h3><p>La Venise de l'Afrique</p></div></a>
+          <a class="card" href="destinations.html#pendjari"><div class="pic pic-pendjari-2"></div><div class="card-body"><h3>Parc National de la Pendjari</h3><p>Safari et grande faune</p></div></a>
+          <a class="card" href="destinations.html#kota"><div class="pic pic-kota-2"></div><div class="card-body"><h3>Chutes de Kota</h3><p>Cascades au cœur de l'Atacora</p></div></a>
+          <a class="card" href="destinations.html#tata"><div class="pic pic-tata-2"></div><div class="card-body"><h3>Tata Somba</h3><p>Maisons-forteresses en terre</p></div></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section pattern">
+      <div class="container">
+        <h2 class="section-title">Expériences uniques</h2>
+        <div class="xp-grid">
+          <a class="xp" href="destinations.html#pendjari"><span>🦁</span>Safari</a>
+          <a class="xp" href="destinations.html#abomey"><span>🎭</span>Culture</a>
+          <a class="xp" href="destinations.html#ouidah"><span>🏝️</span>Plages</a>
+          <a class="xp" href="destinations.html#tata"><span>🎨</span>Artisanat</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta">
+          <div class="cta-text">
+            <h2>Préparez votre voyage</h2>
+            <p class="lead">Découvrez nos circuits sur mesure et préparez votre voyage au Bénin avec nos conseillers locaux passionnés.</p>
+            <a class="btn" href="contact.html">Planifier mon séjour</a>
+          </div>
+          <div class="pic pic-voyage" role="img" aria-label="Pirogue à voile à Ganvié"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container foot">
+      <a class="logo" href="index.html"><img class="logo-mark" src="images/drapeau-benin.svg" width="28" height="28" alt=""><span>Bénin<small>Découverte</small></span></a>
+      <div><h4>Contact &amp; Notre Équipe</h4><p><a href="contact.html">Nous écrire</a></p></div>
+      <div><h4>Horaires</h4><p>Lun - Sam : 8h00 - 18h00</p></div>
+    </div>
+    <p class="copy">© 2026 Bénin Découverte — Photos : <a href="credits.html">crédits et licences</a>.</p>
+  </footer>
+</body>
+</html>

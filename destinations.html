@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="color-scheme" content="light dark">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sites touristiques — Bénin Découverte</title>
+  <meta name="description" content="Les trésors du Bénin : sites historiques, culturels et naturels exceptionnels.">
+  <link rel="icon" href="images/drapeau-benin.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container nav" aria-label="Navigation principale">
+      <a class="logo" href="index.html"><img class="logo-mark" src="images/drapeau-benin.svg" width="28" height="28" alt=""><span>Bénin<small>Découverte</small></span></a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Ouvrir le menu">
+      <label for="nav-toggle" class="burger">☰</label>
+      <ul class="menu">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a class="active" href="destinations.html">Destinations</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <label class="theme" title="Mode jour / nuit">
+        <input type="checkbox" id="theme" aria-label="Changer de mode jour / nuit">
+        <span aria-hidden="true">☀️</span><span aria-hidden="true">🌙</span>
+      </label>
+    </nav>
+  </header>
+  <script src="theme.js"></script>
+
+  <main>
+    <section class="hero hero-center">
+      <div class="pic pic-hero-dest" aria-hidden="true"></div>
+      <div class="container hero-body">
+        <h1>Les Trésors du Bénin</h1>
+        <p>Explorez nos sites historiques, culturels et naturels exceptionnels.</p>
+      </div>
+    </section>
+
+    <section class="section" id="culture">
+      <div class="container sites">
+        <div class="filters" role="radiogroup" aria-label="Filtrer par catégorie">
+          <strong>Filtrer par catégorie</strong>
+          <input type="radio" name="cat" id="f-all" checked><label class="chip" for="f-all">Tous</label>
+          <input type="radio" name="cat" id="f-hist"><label class="chip" for="f-hist">🏛️ Histoire &amp; Culture</label>
+          <input type="radio" name="cat" id="f-nature"><label class="chip" for="f-nature">🦁 Parcs &amp; Safari</label>
+          <input type="radio" name="cat" id="f-eau"><label class="chip" for="f-eau">🌊 Lacs &amp; Lagunes</label>
+        </div>
+
+        <div class="cards cards-2" id="circuits">
+          <article class="card site-card" id="ganvie" data-cat="eau hist">
+            <div class="pic pic-ganvie big"><div class="badges"><span class="badge">Populaire</span></div></div>
+            <div class="card-body">
+              <h3>Ganvié – La Venise de l'Afrique</h3>
+              <p>Village lacustre bâti sur pilotis au cœur du lac Nokoué, où la vie s'organise entièrement sur l'eau, entre pirogues et marchés flottants.</p>
+              <div class="card-foot"><span class="stars">★★★★☆<span>4,5</span></span></div>
+            </div>
+          </article>
+
+          <article class="card site-card" id="pendjari" data-cat="nature">
+            <div class="pic duo"><div class="pic pic-pendjari" role="img" aria-label="Éléphants de la Pendjari"></div><div class="pic pic-pendjari-entree" role="img" aria-label="Porte d'entrée du Parc National de la Pendjari"></div><div class="badges"><span class="badge">Nature</span><span class="badge">Safari</span></div></div>
+            <div class="card-body">
+              <h3>Parc National de la Pendjari</h3>
+              <p>Réserve de biosphère du nord du pays : éléphants, lions, hippopotames et antilopes dans de vastes savanes.</p>
+              <div class="card-foot"><span class="stars">★★★★★<span>4,9</span></span></div>
+            </div>
+          </article>
+
+          <article class="card site-card" id="abomey" data-cat="hist">
+            <div class="pic pic-abomey big"><div class="badges"><span class="badge">UNESCO</span></div></div>
+            <div class="card-body">
+              <h3>Palais Royaux d'Abomey</h3>
+              <p>Site du patrimoine mondial ayant abrité les rois du Dahomey, ses bas-reliefs racontent l'histoire d'un puissant royaume.</p>
+              <div class="card-foot"><span class="stars">★★★★☆<span>4,5</span></span></div>
+            </div>
+          </article>
+
+          <article class="card site-card" id="ouidah" data-cat="hist">
+            <div class="pic pic-ouidah big"><div class="badges"><span class="badge">Mémoire</span></div></div>
+            <div class="card-body">
+              <h3>Ouidah – Route des Esclaves &amp; Temple des Pythons</h3>
+              <p>Ville historique et capitale du Vodoun : Porte du Non-Retour, route des esclaves et temple sacré des pythons.</p>
+              <div class="card-foot"><span class="stars">★★★★☆<span>4,6</span></span></div>
+            </div>
+          </article>
+
+          <article class="card site-card" id="kota" data-cat="nature eau">
+            <div class="pic pic-kota big"><div class="badges"><span class="badge">Nature</span></div></div>
+            <div class="card-body">
+              <h3>Chutes de Kota</h3>
+              <p>Cascades rafraîchissantes nichées dans la forêt de l'Atacora, idéales pour une baignade après une belle randonnée.</p>
+              <div class="card-foot"><span class="stars">★★★★☆<span>4,4</span></span></div>
+            </div>
+          </article>
+
+          <article class="card site-card" id="tata" data-cat="hist">
+            <div class="pic pic-tata big"><div class="badges"><span class="badge">Architecture</span></div></div>
+            <div class="card-body">
+              <h3>Tata Somba – Atacora</h3>
+              <p>Habitations fortifiées en terre du peuple Batammariba, chefs-d'œuvre d'architecture vernaculaire inscrits à l'UNESCO.</p>
+              <div class="card-foot"><span class="stars">★★★★☆<span>4,7</span></span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container foot">
+      <a class="logo" href="index.html"><img class="logo-mark" src="images/drapeau-benin.svg" width="28" height="28" alt=""><span>Bénin<small>Découverte</small></span></a>
+      <div><h4>Contact &amp; Notre Équipe</h4><p><a href="contact.html">Nous écrire</a></p></div>
+      <div><h4>Horaires</h4><p>Lun - Sam : 8h00 - 18h00</p></div>
+    </div>
+    <p class="copy">© 2026 Bénin Découverte — Photos : <a href="credits.html">crédits et licences</a>.</p>
+  </footer>
+</body>
+</html>
