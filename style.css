@@ -93,7 +93,7 @@ a { color: inherit; text-decoration: none; }
 .pic-pendjari-entree { background-image: url("images/pendjari-entree.jpg"); }
 .pic-pendjari-2   { background-image: url("images/pendjari-elephants.jpg"); background-position: 50% 30%; }
 .pic-abomey       { background-image: url("images/abomey-palais.jpg"); }
-.pic-kota         { background-image: url("images/kota-baignade.jpg"); }
+.pic-kota         { background-image: url("images/kota-chute.jpg"); }
 .pic-kota-2       { background-image: url("images/kota-baignade.jpg"); }
 .pic-tata         { background-image: url("images/tata-village.jpg"); background-position: 50% 65%; }
 .pic-tata-2       { background-image: url("images/tata-porte.jpg"); }
@@ -103,7 +103,7 @@ a { color: inherit; text-decoration: none; }
 /* Deux photos côte à côte dans une même carte */
 .duo { display: grid; grid-template-columns: 55fr 45fr; gap: 3px; background: var(--surface); filter: none; }
 .pic-hero-dest    { background-image: url("images/atacora-paysage.jpg"); background-position: 50% 48%; }
-.pic-hero-contact { background-image: url("images/ganvie-village.jpg"); background-position: 50% 45%; }
+.pic-hero-contact { background-image: url("images/pagayeuse.jpg"); background-position: 50% 28%; }
 
 /* ----- Hero ----- */
 .hero { position: relative; color: #fff; background: #1d120a; }
