@@ -2,6 +2,8 @@
 
 Site web de tourisme consacré au Bénin.
 
+**Visiter le site : https://jorys-di.github.io/Site_Touristique/**
+
 ## Contexte
 
 Ce projet était un exposé de ma première année en SIL, pour le cours de **Programmation Web 1**. Il fallait créer un site web de tourisme du Bénin en HTML et CSS.
